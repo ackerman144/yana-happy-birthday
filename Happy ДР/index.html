@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>С Днём Рождения, Яна! 🎉</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<canvas id="confettiCanvas"></canvas>
+
+<main class="card">
+  <!-- ЭКРАН 1: ЗАСТАВКА С РЫЖИМ КОТОМ -->
+  <div id="screen-start" class="screen active">
+    <img src="cat1.png" alt="Рыжий кот" class="cat-img">
+    <h1>Яна, тут для тебя кое-что есть...</h1>
+    <button class="btn" id="openBtn">Открыть поздравление 🎁</button>
+  </div>
+
+  <!-- ЭКРАН 2: ПОЗДРАВЛЕНИЕ -->
+  <div id="screen-main" class="screen">
+    <img src="cat2.png" alt="Кот с тортом" class="cat-img small">
+    
+    <div class="greeting">
+      <p><b>Яна, с твоим днём рождения!</b> 🎂</p>
+      <p>Пусть в жизни будет больше поводов улыбаться без причины, людей, которые ценят тебя настоящую, и моментов, которые хочется сохранить в памяти.</p>
+      <p>Желаем тебе лёгкости — в решениях, в дороге, в мыслях. Пусть всё, что ты задумала, получается, а то, что тревожит, — отпускается само. И пусть впереди будет много яркого, тёплого и по-настоящему твоего.</p>
+      <p class="signature">С любовью,<br><b>Игорь, Есения, Олеся, Женя</b> 💜</p>
+    </div>
+
+    <button class="btn party" id="partyBtn">Запустить салют 🎉</button>
+  </div>
+</main>
+
+<script src="index.js"></script>
+</body>
+</html>
